@@ -1,0 +1,23 @@
+Design a clean, modern, and responsive Pharmacovigilance Platform (ADR Reporting System) using only HTML, CSS, and JavaScript. The interface should follow a professional healthcare theme (blue–white palette) and include a structured layout:
+
+Header Dashboard – Title: “Pharmacovigilance Reporting System” with a short subtitle about drug safety monitoring.
+
+ADR Reporting Form – Logically grouped sections:
+
+Patient Details (Name, Age, Gender)
+
+Drug Information (Drug Name, Dosage, Route, Indication)
+
+Adverse Event Details (Description, Onset Date, Severity dropdown: Mild/Moderate/Severe/Life-threatening, Outcome)
+
+Reporter Information (Doctor/Pharmacist/Patient)
+
+Validation – JavaScript-based required field validation.
+
+Dynamic Report Table – Display submitted reports instantly below the form.
+
+Mini Analytics Panel – Show total reports and severity-wise count with color indicators (green, orange, red).
+
+Fully responsive layout, clean typography, user-friendly spacing, and logical data flow.
+
+No backend, database, or external frameworks. Front-end only.
